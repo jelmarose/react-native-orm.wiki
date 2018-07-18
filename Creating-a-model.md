@@ -10,6 +10,6 @@ Set the model's properties using `this.modelName` and `this.fields`.
 
 Set the database table for the model
 
-`this.tableName(this.modelName)
+`this.tableName(this.modelName)`
 
-     .tableFields(this.fields);`
+`     .tableFields(this.fields);`
